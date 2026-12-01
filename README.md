@@ -4,7 +4,7 @@ This is CS50's Introduction to Programming with Scratch solution for all assignm
 <p align="center">
   <img src="https://cs50.gallerycdn.vsassets.io/extensions/cs50/ddb50/1.1.2/1691002683906/Microsoft.VisualStudio.Services.Icons.Default" alt="CS50 Duck" title="Quack!" width="150" />
 </p>
-----------------
+
 
 # CS50S
 
