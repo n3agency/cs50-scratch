@@ -2,7 +2,7 @@
 This is CS50's Introduction to Programming with Scratch solution for all assignments
 ----------------
 <p align="center">
-  <img src="https://cs50.gallerycdn.vsassets.io/extensions/cs50/ddb50/1.1.2/1691002683906/Microsoft.VisualStudio.Services.Icons.Default" alt="CS50 Duck" title="Quack!" width="150" />
+  <img src="https://[cs50.gallerycdn.vsassets.io/extensions/cs50/ddb50/1.1.2/1691002683906/](https://cs50.harvard.edu/scratch/weeks/5/#week-5-conditions)Microsoft.VisualStudio.Services.Icons.Default" alt="CS50 Duck" title="Quack!" width="150" />
 </p>
 
 
